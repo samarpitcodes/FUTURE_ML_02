@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+ml_env/
+venv/
+.vscode/
+.DS_Store
